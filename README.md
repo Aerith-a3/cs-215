@@ -9,7 +9,7 @@ This project compares two personal Spotify listening histories to examine not on
 
 ## Interactive Project
 
-**[View the full interactive data story](https://budllaa.github.io/cs215/final-project/)**
+**[View the full interactive data story](https://aerith-a3.github.io/cs-215/final-project/)**
 
 The project page is designed as a scrolling data-journalism story for a general audience. It includes an interactive Artist Atlas, listening clocks, monthly listening rivers, similarity analysis, and a PCA visualization.
 
@@ -292,7 +292,7 @@ Other referenced documentation includes:
 ## Project Links
 
 **Interactive project:**  
-https://budllaa.github.io/cs215/final-project/
+https://aerith-a3.github.io/cs-215/final-project/
 
 **Analysis notebook:**  
 [`final-project/FINAL_Two_People_Two_Wrapped_Worlds.ipynb`](final-project/FINAL_Two_People_Two_Wrapped_Worlds.ipynb)
